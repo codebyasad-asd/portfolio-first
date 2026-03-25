@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact | Mohd Asad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div>
+          <div class="nav-badge">Portfolio</div>
+          <div class="nav-name">Mohd Asad</div>
+          <div class="nav-role">Engineering Student · Web & Cyber</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section>
+      <div class="section-inner">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Contact</div>
+            <h2 class="section-title">Let’s connect</h2>
+          </div>
+          <p class="section-desc">
+            If you’re looking for a motivated engineering student with interest in
+            web development and cybersecurity, I’d be happy to talk.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <!-- TODO: paste your contact page text here if you have specific info -->
+            <p class="contact-highlight">
+              I’m open to internships, trainee roles, and opportunities where I can
+              learn from experienced developers and security professionals.
+            </p>
+            <ul class="contact-points">
+              <li>✔️ Open to remote and hybrid work</li>
+              <li>✔️ Comfortable with frontend basics and security fundamentals</li>
+              <li>✔️ Ready to learn new tools and workflows</li>
+            </ul>
+
+            <ul class="social-list">
+              <!-- TODO: update these to your real profiles -->
+              <li>
+                <a href="mailto:youremail@example.com" class="social-link">
+                  <span class="icon">📧</span>
+                  <span>asadmohd0980@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com" target="_blank" class="social-link">
+                  <span class="icon">🔗</span>
+                  <span>https://www.linkedin.com/in/mohd-asad-a19a6828b/</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" class="social-link">
+                  <span class="icon">💻</span>
+                  <span>https://github.com/codebyasad-asd</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form">
+            <form id="contactForm" onsubmit="handleFormSubmit(event)">
+              <div class="form-row">
+                <div style="flex: 1 1 150px;">
+                  <label for="name">Name</label>
+                  <input
+                    id="name"
+                    type="text"
+                    class="input"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div style="flex: 1 1 150px;">
+                  <label for="email">Email</label>
+                  <input
+                    id="email"
+                    type="email"
+                    class="input"
+                    placeholder="asadmod0980@gmail.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  class="input"
+                  placeholder="Tell me about the role, project, or opportunity..."
+                  required
+                ></textarea>
+              </div>
+              <div class="form-footer">
+                <div id="formStatus">This form will open your email app.</div>
+                <button type="submit" class="btn btn-primary">
+                  <span class="icon">📨</span>
+                  <span>Send message</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer">
+          <span>© <span id="year"></span> Mohd Asad. All rights reserved.</span>
+          <span>Built with HTML, CSS & a bit of JS.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const status = document.getElementById("formStatus");
+
+      if (!name || !email || !message) {
+        status.textContent = "Please fill all fields before sending.";
+        return;
+      }
+
+      // TODO: set your own email here
+      const targetEmail = "asadmod0980@gmail.com";
+
+      const subject = encodeURIComponent(
+        "Internship / Collaboration – " + name
+      );
+      const body = encodeURIComponent(
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\n\nMessage:\n" + message
+      );
+
+      const mailto = "mailto:" + targetEmail + "?subject=" + subject + "&body=" + body;
+      window.location.href = mailto;
+      status.textContent = "Opening your email app...";
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

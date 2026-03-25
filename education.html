@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Education | Mohd Asad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div>
+          <div class="nav-badge">Portfolio</div>
+          <div class="nav-name">Mohd Asad</div>
+          <div class="nav-role">Engineering Student · Web & Cyber</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section>
+      <div class="section-inner">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Education</div>
+            <h2 class="section-title">My academic journey</h2>
+          </div>
+          <p class="section-desc">
+            The formal education that has shaped my understanding of engineering and
+            computer science, plus the extra learning I do on my own.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- TODO: replace with your real education from education.html -->
+          <article class="card">
+            <div class="card-title">B.Tech in Engineering</div>
+            <div class="card-subtitle">computer science and engineering · St martins engineering college</div>
+            <p style="margin-bottom: 0.55rem;">
+              <!-- Your description here -->
+              Studying core engineering and computer science subjects, including
+              programming, data structures, computer networks, and operating systems.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Year: 2nd / 3rd etc.</span>
+              <span class="tag">Location: India</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-title">Online Learning</div>
+            <div class="card-subtitle">Self-paced courses & tutorials</div>
+            <p style="margin-bottom: 0.55rem;">
+              <!-- Your online courses / platforms here -->
+              Learning web development and cybersecurity through online resources like
+              documentation, tutorials, and practice platforms.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Web Dev</span>
+              <span class="tag">Cybersecurity</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>© <span id="year"></span> Mohd Asad. All rights reserved.</span>
+      <span>Built with HTML, CSS & a bit of JS.</span>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

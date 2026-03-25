@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About | Mohd Asad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div>
+          <div class="nav-badge">Portfolio</div>
+          <div class="nav-name">Mohd Asad</div>
+          <div class="nav-role">Engineering Student · Web & Cyber</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="education.html">Education</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section>
+      <div class="section-inner">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">About</div>
+            <h2 class="section-title">Who I am</h2>
+          </div>
+          <p class="section-desc">
+            A quick look at my journey, how I think, and what motivates me as an
+            engineering student who loves web development and cybersecurity.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <!-- TODO: paste your about.html info here (intro, story, interests, etc.) -->
+            <p>
+              I'm <span class="hero-highlight">Mohd Asad</span>, an engineering student
+              interested in building web apps and understanding how to protect them
+              from security issues.
+            </p>
+            <p>
+              I enjoy turning ideas into simple, modern interfaces and then thinking
+              like an attacker to see where things might break. This combination of
+              creativity and security keeps me motivated to learn more every day.
+            </p>
+            <p>
+              Outside of coding, I like exploring new tools, reading about real-world
+              hacking incidents, and understanding how companies keep their systems
+              secure.
+            </p>
+          </div>
+
+          <div class="about-side-card">
+            <div style="font-size: 0.85rem; font-weight: 500; margin-bottom: 0.2rem;">
+              Snapshot
+            </div>
+            <ul class="info-list">
+              <li class="info-item">
+                <span class="info-label">Name</span>
+                <span class="info-value">Mohd Asad</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Role</span>
+                <span class="info-value">Engineering Student</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Interests</span>
+                <span class="info-value">Web Dev · Cybersecurity</span>
+              </li>
+              <li class="info-item">
+                <!-- TODO: change to your real branch / year / college -->
+                <span class="info-label">Branch</span>
+                <span class="info-value">B.Tech (Engineering)</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Looking for</span>
+                <span class="info-value">Internships (Web/Security)</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Location</span>
+                <span class="info-value">India&australia · Open to remote</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>© <span id="year"></span> Mohd Asad. All rights reserved.</span>
+      <span>Built with HTML, CSS & a bit of JS.</span>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

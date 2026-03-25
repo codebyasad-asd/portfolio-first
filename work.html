@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Work | Mohd Asad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div>
+          <div class="nav-badge">Portfolio</div>
+          <div class="nav-name">Mohd Asad</div>
+          <div class="nav-role">Engineering Student · Web & Cyber</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="work.html" class="active">Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section>
+      <div class="section-inner">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Work</div>
+            <h2 class="section-title">Projects & experience</h2>
+          </div>
+          <p class="section-desc">
+            The projects and experiments where I practice web development and
+            cybersecurity concepts. Many are small, but each one teaches me something.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- TODO: paste each project from your work.html -->
+          <article class="card">
+            <div class="project-label">Web · Personal</div>
+            <div class="project-header">
+              <h3 class="project-title">Portfolio Website</h3>
+              <span class="project-year">2025</span>
+            </div>
+            <p class="project-desc">
+              <!-- Your own description -->
+              A personal portfolio site to showcase my skills, education, and contact
+              details to potential internship providers.
+            </p>
+            <div class="tag-row" style="margin-top: 0.4rem;">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Custom Layout</span>
+            </div>
+            <!-- TODO: add GitHub link -->
+            <a href="#" class="project-link">
+              <span>View code</span>
+              <span>↗</span>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="project-label">Web · Security</div>
+            <div class="project-header">
+              <h3 class="project-title">Secure Login Demo</h3>
+              <span class="project-year">2025</span>
+            </div>
+            <p class="project-desc">
+              <!-- Your own description -->
+              A simple login page to practice client-side validation and think about
+              secure authentication patterns.
+            </p>
+            <div class="tag-row" style="margin-top: 0.4rem;">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Form Validation</span>
+              <span class="tag">Security Basics</span>
+            </div>
+            <a href="#" class="project-link">
+              <span>View project</span>
+              <span>↗</span>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="project-label">Notes · Cybersecurity</div>
+            <div class="project-header">
+              <h3 class="project-title">Web Vulnerability Notes</h3>
+              <span class="project-year">2025</span>
+            </div>
+            <p class="project-desc">
+              <!-- Your own description -->
+              A notes repo where I summarise OWASP Top 10, common attacks, and secure
+              coding tips from a beginner’s perspective.
+            </p>
+            <div class="tag-row" style="margin-top: 0.4rem;">
+              <span class="tag">OWASP</span>
+              <span class="tag">XSS</span>
+              <span class="tag">SQL Injection</span>
+            </div>
+            <a href="#" class="project-link">
+              <span>View notes</span>
+              <span>↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>© <span id="year"></span> Mohd Asad. All rights reserved.</span>
+      <span>Built with HTML, CSS & a bit of JS.</span>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
